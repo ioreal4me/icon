@@ -1,0 +1,237 @@
+{
+  "name": "icon",
+  "icons": [
+    {
+      "name": "12306.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/12306.png"
+    },
+    {
+      "name": "Airport.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Airport.png"
+    },
+    {
+      "name": "Apple.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Apple.png"
+    },
+    {
+      "name": "Australia.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Australia.png"
+    },
+    {
+      "name": "Auto.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Auto.png"
+    },
+    {
+      "name": "Canada.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Canada.png"
+    },
+    {
+      "name": "ChatGPT.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/ChatGPT.png"
+    },
+    {
+      "name": "China.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/China.png"
+    },
+    {
+      "name": "Chrome.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Chrome.png"
+    },
+    {
+      "name": "Cloudflare.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Cloudflare.png"
+    },
+    {
+      "name": "DiDi.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/DiDi.png"
+    },
+    {
+      "name": "EU.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/EU.png"
+    },
+    {
+      "name": "Final.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Final.png"
+    },
+    {
+      "name": "France.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/France.png"
+    },
+    {
+      "name": "Game.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Game.png"
+    },
+    {
+      "name": "Germany.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Germany.png"
+    },
+    {
+      "name": "GitHub.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/GitHub.png"
+    },
+    {
+      "name": "Global.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Global.png"
+    },
+    {
+      "name": "Google.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Google.png"
+    },
+    {
+      "name": "HongKong.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/HongKong.png"
+    },
+    {
+      "name": "HuPu.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/HuPu.png"
+    },
+    {
+      "name": "Instagram.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Instagram.png"
+    },
+    {
+      "name": "Japan.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Japan.png"
+    },
+    {
+      "name": "Korea.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Korea.png"
+    },
+    {
+      "name": "Macao.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Macao.png"
+    },
+    {
+      "name": "Malaysia.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Malaysia.png"
+    },
+    {
+      "name": "Meta.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Meta.png"
+    },
+    {
+      "name": "MiHoYo.PNG",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/MiHoYo.PNG"
+    },
+    {
+      "name": "Microsoft.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Microsoft.png"
+    },
+    {
+      "name": "Muse.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Muse.png"
+    },
+    {
+      "name": "NeteaseMusic.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/NeteaseMusic.png"
+    },
+    {
+      "name": "PDD.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/PDD.png"
+    },
+    {
+      "name": "PikPak.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/PikPak.png"
+    },
+    {
+      "name": "Russia.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Russia.png"
+    },
+    {
+      "name": "SSID.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/SSID.png"
+    },
+    {
+      "name": "ScriptHub.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/ScriptHub.png"
+    },
+    {
+      "name": "Singapore.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Singapore.png"
+    },
+    {
+      "name": "Spotify.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Spotify.png"
+    },
+    {
+      "name": "Taiwan.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Taiwan.png"
+    },
+    {
+      "name": "Taobao.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Taobao.png"
+    },
+    {
+      "name": "Telegram.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Telegram.png"
+    },
+    {
+      "name": "UK.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/UK.png"
+    },
+    {
+      "name": "US.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/US.png"
+    },
+    {
+      "name": "Weibo.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Weibo.png"
+    },
+    {
+      "name": "Windows.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Windows.png"
+    },
+    {
+      "name": "X.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/X.png"
+    },
+    {
+      "name": "YouTube.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/YouTube.png"
+    },
+    {
+      "name": "bilibili.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/bilibili.png"
+    },
+    {
+      "name": "coolapk.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/coolapk.png"
+    },
+    {
+      "name": "goofish.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/goofish.png"
+    },
+    {
+      "name": "hupu.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/hupu.png"
+    },
+    {
+      "name": "jd.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/jd.png"
+    },
+    {
+      "name": "kujiequ.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/kujiequ.png"
+    },
+    {
+      "name": "kuro.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/kuro.png"
+    },
+    {
+      "name": "pdd.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/pdd.png"
+    },
+    {
+      "name": "pikpak.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/pikpak.png"
+    },
+    {
+      "name": "taobao.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/taobao.png"
+    },
+    {
+      "name": "wb.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/wb.png"
+    }
+  ]
+}
