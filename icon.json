@@ -14,6 +14,10 @@
       "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Apple.png"
     },
     {
+      "name": "Apple_Intelligence.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Apple_Intelligence.png"
+    },
+    {
       "name": "Australia.png",
       "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Australia.png"
     },
@@ -38,8 +42,16 @@
       "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Chrome.png"
     },
     {
+      "name": "Claude.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Claude.png"
+    },
+    {
       "name": "Cloudflare.png",
       "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Cloudflare.png"
+    },
+    {
+      "name": "Codex.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Codex.png"
     },
     {
       "name": "DiDi.png",
@@ -70,6 +82,14 @@
       "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/GitHub.png"
     },
     {
+      "name": "GitHub_1.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/GitHub_1.png"
+    },
+    {
+      "name": "GitHub_2.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/GitHub_2.png"
+    },
+    {
       "name": "Global.png",
       "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Global.png"
     },
@@ -80,6 +100,14 @@
     {
       "name": "Google1.png",
       "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Google1.png"
+    },
+    {
+      "name": "Google_Antigravity.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Google_Antigravity.png"
+    },
+    {
+      "name": "Google_Voice.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Google_Voice.png"
     },
     {
       "name": "HongKong.png",
@@ -160,6 +188,10 @@
     {
       "name": "Singapore.png",
       "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Singapore.png"
+    },
+    {
+      "name": "Siri_AI.png",
+      "url": "https://raw.githubusercontent.com/ioreal4me/icon/main/Siri_AI.png"
     },
     {
       "name": "Spotify.png",
